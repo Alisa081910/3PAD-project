@@ -1,6 +1,6 @@
 #Author: Alisa Taele
-#Date: to be entered reminder!
-#Purpose: Welcome Screen 3 - Maths Game 
+#Date:9/7.26
+#Purpose: Maths Game 
 
 #GUI Libraries
 #- - - - - - - 
